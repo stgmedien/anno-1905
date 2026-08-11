@@ -12,6 +12,9 @@ prototyp/QR-CODE-HANDY.png
 anno1905_dossier/bilder/
 anno1905_dossier/rohdaten_html/
 
+# Erzeugtes Auslieferungspaket der Präsentation (aus deck.html + index.html gebaut)
+praesentation/dist/
+
 # System
 .DS_Store
 *.log

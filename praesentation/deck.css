@@ -1,0 +1,388 @@
+/* ============================================================
+   ANNO 1905 — Präsentation
+   Gestaltung bewusst identisch zur vorgeschlagenen Website:
+   das Deck ist selbst der erste Beweis.
+   Bühne: 1920 × 1080
+   ============================================================ */
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: block;
+  src: url('assets/fonts/CormorantGaramond.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: block;
+  src: url('assets/fonts/CormorantGaramond-Italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('assets/fonts/Inter.woff2') format('woff2');
+}
+
+:root {
+  --gruen: #16211b;
+  --gruen-tief: #0e1712;
+  --gruen-hell: #1e2c24;
+  --creme: #f6f1e7;
+  --creme-tief: #ebe3d3;
+  --tinte: #262b23;
+  --grau: #7c8074;
+  --messing: #a3823f;
+  --messing-hell: #c9a765;
+  --rot: #9c3b2e;
+
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Inter', -apple-system, 'Helvetica Neue', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--gruen);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Bühne ---------- */
+.buehne {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--gruen);
+  color: var(--creme);
+}
+.buehne.hell { background: var(--creme); color: var(--tinte); }
+.innen {
+  position: absolute;
+  inset: 0;
+  padding: 92px 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ---------- Typografie ---------- */
+.kicker {
+  font: 600 19px/1 var(--sans);
+  letter-spacing: .26em;
+  text-transform: uppercase;
+  color: var(--messing-hell);
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 40px;
+}
+.kicker::before {
+  content: '';
+  width: 62px;
+  height: 1px;
+  background: currentColor;
+  flex: none;
+}
+.hell .kicker { color: var(--messing); }
+
+h1 {
+  font-family: var(--serif);
+  font-weight: 560;
+  font-size: 128px;
+  line-height: .98;
+  letter-spacing: -.02em;
+}
+h2 {
+  font-family: var(--serif);
+  font-weight: 560;
+  font-size: 76px;
+  line-height: 1.06;
+  letter-spacing: -.012em;
+  max-width: 20ch;
+}
+h2.schmal { max-width: 21ch; }
+h2.klein { font-size: 66px; max-width: 24ch; }
+
+.fliess {
+  font-size: 30px;
+  line-height: 1.58;
+  max-width: 46ch;
+  color: rgba(246, 241, 231, .78);
+  margin-top: 26px;
+}
+.hell .fliess { color: #4a4f44; }
+.fliess strong { color: var(--creme); font-weight: 600; }
+.hell .fliess strong { color: var(--tinte); }
+
+.gross-serif {
+  font-family: var(--serif);
+  font-size: 46px;
+  line-height: 1.34;
+  font-style: italic;
+  max-width: 24ch;
+}
+
+/* ---------- Zahlen ---------- */
+.zahl {
+  font-family: var(--serif);
+  font-weight: 560;
+  font-size: 196px;
+  line-height: .9;
+  letter-spacing: -.03em;
+  color: var(--messing-hell);
+  font-variant-numeric: tabular-nums;
+}
+.hell .zahl { color: var(--messing); }
+.zahl-klein { font-size: 116px; }
+.zahl-label {
+  font: 500 22px/1.4 var(--sans);
+  letter-spacing: .04em;
+  color: var(--grau);
+  margin-top: 18px;
+  max-width: 22ch;
+}
+
+/* ---------- Raster ---------- */
+.zwei {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 96px;
+  align-items: center;
+  height: 100%;
+}
+.zwei.links-breit { grid-template-columns: 1.25fr 1fr; }
+.zwei.rechts-breit { grid-template-columns: 1fr 1.3fr; }
+.drei { display: grid; grid-template-columns: repeat(3, 1fr); gap: 52px; }
+
+/* ---------- Telefon-Mockup ---------- */
+.telefon {
+  position: relative;
+  width: 340px;
+  height: 736px;
+  border-radius: 46px;
+  background: #0b0f0c;
+  padding: 11px;
+  box-shadow: 0 50px 100px rgba(0, 0, 0, .5), 0 0 0 1px rgba(255, 255, 255, .09);
+  flex: none;
+}
+.telefon .schirm {
+  width: 100%;
+  height: 100%;
+  border-radius: 36px;
+  overflow: hidden;
+  background: #fff;
+  position: relative;
+}
+.telefon .schirm img {
+  width: 100%;
+  display: block;
+}
+.telefon .kerbe {
+  position: absolute;
+  top: 11px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 108px;
+  height: 26px;
+  background: #0b0f0c;
+  border-radius: 0 0 16px 16px;
+  z-index: 2;
+}
+.telefon-etikett {
+  font: 600 17px/1 var(--sans);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  margin-top: 30px;
+  text-align: center;
+  color: var(--grau);
+}
+.telefon-etikett.jetzt { color: #b06a5c; }
+.telefon-etikett.neu { color: var(--messing-hell); }
+.hell .telefon-etikett.neu { color: var(--messing); }
+
+.telefon-paar {
+  display: flex;
+  gap: 68px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ---------- Befund-Karte ---------- */
+.befund {
+  border-left: 3px solid var(--rot);
+  background: rgba(156, 59, 46, .1);
+  padding: 26px 34px;
+  margin-top: 30px;
+  max-width: 44ch;
+}
+.befund .titel {
+  font: 600 20px/1 var(--sans);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #d08575;
+  margin-bottom: 14px;
+}
+.befund .text { font-size: 27px; line-height: 1.5; color: rgba(246, 241, 231, .86); }
+.hell .befund { background: rgba(156, 59, 46, .07); }
+.hell .befund .titel { color: var(--rot); }
+.hell .befund .text { color: #4a4f44; }
+
+/* ---------- Rechnung ---------- */
+.rechnung { margin-top: 20px; max-width: 900px; }
+.rechnung .zeile {
+  display: flex;
+  align-items: baseline;
+  gap: 26px;
+  padding: 25px 0;
+  border-bottom: 1px solid rgba(246, 241, 231, .14);
+  font-size: 29px;
+}
+.hell .rechnung .zeile { border-color: rgba(38, 43, 35, .14); }
+.rechnung .zeile .was { flex: 1; }
+.rechnung .zeile .wert {
+  font-family: var(--serif);
+  font-size: 42px;
+  font-weight: 560;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.rechnung .zeile.summe {
+  border-bottom: none;
+  border-top: 2px solid var(--messing);
+  margin-top: 12px;
+  padding-top: 32px;
+}
+.rechnung .zeile.summe .wert { color: var(--messing-hell); font-size: 56px; }
+.hell .rechnung .zeile.summe .wert { color: var(--messing); }
+
+/* ---------- Preis ---------- */
+.preis-karte {
+  background: rgba(246, 241, 231, .05);
+  border: 1px solid rgba(246, 241, 231, .16);
+  border-radius: 4px;
+  padding: 52px 56px;
+}
+.hell .preis-karte { background: #fff; border-color: rgba(38, 43, 35, .12); }
+.preis-karte.gehoben { border-color: var(--messing); }
+.preis-karte .art {
+  font: 600 18px/1 var(--sans);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--messing-hell);
+  margin-bottom: 24px;
+}
+.hell .preis-karte .art { color: var(--messing); }
+.preis-karte .betrag {
+  font-family: var(--serif);
+  font-size: 96px;
+  font-weight: 560;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.preis-karte .einheit { font-size: 26px; color: var(--grau); margin-top: 12px; }
+.preis-karte ul { list-style: none; margin-top: 34px; }
+.preis-karte li {
+  font-size: 24px;
+  line-height: 1.5;
+  padding: 11px 0 11px 32px;
+  position: relative;
+  color: rgba(246, 241, 231, .8);
+}
+.hell .preis-karte li { color: #4a4f44; }
+.preis-karte li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 22px;
+  width: 13px;
+  height: 1px;
+  background: var(--messing);
+}
+
+/* ---------- Einwand / Antwort ---------- */
+.einwand { padding: 30px 0; border-bottom: 1px solid rgba(246, 241, 231, .13); }
+.hell .einwand { border-color: rgba(38, 43, 35, .13); }
+.einwand .frage {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 34px;
+  line-height: 1.3;
+  color: var(--creme);
+  margin-bottom: 12px;
+}
+.hell .einwand .frage { color: var(--tinte); }
+.einwand .antwort { font-size: 24px; line-height: 1.55; color: rgba(246, 241, 231, .72); }
+.hell .einwand .antwort { color: #565b4f; }
+
+/* ---------- Merkmalskacheln ---------- */
+.kachel {
+  border-top: 1px solid rgba(246, 241, 231, .2);
+  padding-top: 30px;
+}
+.hell .kachel { border-color: rgba(38, 43, 35, .18); }
+.kachel .nr {
+  font: 600 17px/1 var(--sans);
+  letter-spacing: .2em;
+  color: var(--messing-hell);
+  margin-bottom: 22px;
+}
+.hell .kachel .nr { color: var(--messing); }
+.kachel h3 {
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 560;
+  line-height: 1.16;
+  margin-bottom: 16px;
+}
+.kachel p { font-size: 23px; line-height: 1.55; color: rgba(246, 241, 231, .72); }
+.hell .kachel p { color: #565b4f; }
+
+/* ---------- Bild-Hintergrund ---------- */
+.bild-voll {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.schleier {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, rgba(14, 23, 18, .95) 0%, rgba(14, 23, 18, .82) 42%, rgba(14, 23, 18, .35) 100%);
+}
+.schleier.mittig {
+  background: linear-gradient(to top, rgba(14, 23, 18, .93) 0%, rgba(14, 23, 18, .55) 55%, rgba(14, 23, 18, .5) 100%);
+}
+
+/* ---------- Fußzeile der Folie ---------- */
+.folien-fuss {
+  position: absolute;
+  left: 130px;
+  right: 130px;
+  bottom: 52px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 500 17px/1 var(--sans);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(246, 241, 231, .62);
+}
+.hell .folien-fuss { color: rgba(38, 43, 35, .58); }
+
+/* ---------- Hilfsklassen ---------- */
+.messing { color: var(--messing-hell); }
+.hell .messing { color: var(--messing); }
+.durchgestrichen { text-decoration: line-through; text-decoration-thickness: 2px; opacity: .5; }
+.mt-s { margin-top: 22px; }
+.mt-m { margin-top: 44px; }
+.mt-l { margin-top: 68px; }

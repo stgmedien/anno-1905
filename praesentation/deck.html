@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anno 1905 — Ihr Auftritt im Netz</title>
+    <meta name="description" content="Vorschlag von stgmedien für den Website-Relaunch des Restaurants Anno 1905, Hamburg." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316211b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c9a765' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E"
+    />
+
+    <script src="vendor/hyperframes-player.global.js"></script>
+    <script src="vendor/hyperframes-slideshow.global.js"></script>
+
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0b120e;
+        font-family: 'Inter', -apple-system, 'Helvetica Neue', sans-serif;
+      }
+      hyperframes-slideshow { outline: none; }
+
+      /* Hinweis für sehr schmale Bildschirme — ein 16:9-Deck ist auf dem
+         Telefon hochkant kaum lesbar. */
+      #quer-hinweis {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: #16211b;
+        color: #f6f1e7;
+        padding: 40px;
+        text-align: center;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+      }
+      #quer-hinweis strong {
+        font-family: Georgia, serif;
+        font-size: 30px;
+        font-weight: 600;
+      }
+      #quer-hinweis span { font-size: 16px; line-height: 1.6; color: rgba(246, 241, 231, .72); max-width: 30ch; }
+      @media (max-width: 700px) and (orientation: portrait) {
+        #quer-hinweis { display: flex; }
+      }
+    </style>
+  </head>
+  <body>
+    <hyperframes-slideshow
+      tabindex="0"
+      style="display: block; position: relative; width: 100vw; height: 100vh"
+    >
+      <hyperframes-player
+        interactive
+        style="position: absolute; inset: 0"
+        src="index.html"
+      ></hyperframes-player>
+
+      <!--
+        Dupliziertes Manifest: <hyperframes-slideshow> liest es aus dem eigenen
+        innerHTML, nicht aus der Komposition im Player. Bei jeder Änderung an
+        Folien, Haltepunkten oder Abzweigen in index.html muss diese Kopie
+        mitgeführt werden.
+      -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          {
+            "sceneId": "s01-titel",
+            "startTime": 0,
+            "endTime": 8,
+            "notes": "Ruhig anfangen. Nicht verkaufen. Erst zuhören: Wie läuft das Weihnachtsgeschäft dieses Jahr?"
+          },
+          {
+            "sceneId": "s02-befund",
+            "startTime": 8,
+            "endTime": 16,
+            "notes": "Ihn selbst nachsehen lassen: anno1905.de/feierlichkeiten/ — zweimal dieselbe Überschrift, zweimal derselbe Text. Als Fund vortragen, nicht als Vorwurf. Danach kurz schweigen.",
+            "fragments": [
+              9.9,
+              12.7,
+              15.4
+            ]
+          },
+          {
+            "sceneId": "s03-beweis",
+            "startTime": 16,
+            "endTime": 24,
+            "notes": "Nicht dramatisieren. Einfach fragen: Welche Zahl gilt denn nun? Meist weiß er es selbst nicht mehr — genau das ist der Punkt."
+          },
+          {
+            "sceneId": "s04-rechnung",
+            "startTime": 24,
+            "endTime": 32,
+            "notes": "Die Zahlen sind seine, nicht meine. Fragen: 'Was nehmen Sie pro Kopf bei einem Buffet?' und dann gemeinsam rechnen.",
+            "fragments": [
+              26.1,
+              28.3,
+              30.7
+            ]
+          },
+          {
+            "sceneId": "s05-presse",
+            "startTime": 32,
+            "endTime": 40,
+            "notes": "Der Testsieger-Artikel ist sein Stolz. Nicht überziehen — ein Satz genügt."
+          },
+          {
+            "sceneId": "s06-handy",
+            "startTime": 40,
+            "endTime": 48,
+            "notes": "Die Musical-Gäste sind sein Alleinstellungsmerkmal. Diese Folie gehört ihm, nicht mir."
+          },
+          {
+            "sceneId": "s07-entwurf",
+            "startTime": 48,
+            "endTime": 56,
+            "notes": "Jetzt das Telefon rüberreichen. Nicht reden, während er wischt.",
+            "fragments": [
+              50.5,
+              54.6
+            ]
+          },
+          {
+            "sceneId": "s08-karte",
+            "startTime": 56,
+            "endTime": 64,
+            "notes": "Punkt: Text findet Google, ein Foto nicht. Beispiel: jemand sucht 'Labskaus Hamburg Altona'."
+          },
+          {
+            "sceneId": "s09-selbst",
+            "startTime": 64,
+            "endTime": 72,
+            "notes": "Wichtigster Punkt für ihn persönlich: Er ruft künftig niemanden mehr an, um die Betriebsferien zu ändern.",
+            "fragments": [
+              66.2,
+              69
+            ]
+          },
+          {
+            "sceneId": "s10-preis",
+            "startTime": 72,
+            "endTime": 80,
+            "notes": "Ruhig und ohne Rechtfertigung vorlesen. Dann still sein und ihn zuerst reden lassen."
+          },
+          {
+            "sceneId": "s11-einwaende",
+            "startTime": 80,
+            "endTime": 88,
+            "notes": "Nur ansprechen, was er von sich aus fragt. Sonst überspringen.",
+            "fragments": [
+              82.1,
+              84.4,
+              86.7
+            ],
+            "hotspots": [
+              {
+                "id": "h-neffe",
+                "label": "Warum nicht der günstige Weg?",
+                "target": "vergleich",
+                "region": {
+                  "x": 52,
+                  "y": 68,
+                  "w": 40,
+                  "h": 22
+                }
+              }
+            ]
+          },
+          {
+            "sceneId": "s12-schritt",
+            "startTime": 88,
+            "endTime": 96,
+            "notes": "Konkret werden: Termin, Umfang, Zeitplan. Nicht mit leeren Händen rausgehen."
+          }
+        ],
+        "slideSequences": [
+          {
+            "id": "vergleich",
+            "label": "Der günstige Weg im Vergleich",
+            "slides": [
+              {
+                "sceneId": "b01-vergleich",
+                "startTime": 96,
+                "endTime": 104,
+                "notes": "Nur zeigen, wenn er nach Baukasten oder Bekanntem fragt. Nicht schlechtreden — die Rechnung sprechen lassen."
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+
+    <div id="quer-hinweis">
+      <strong>Bitte quer halten</strong>
+      <span>Die Präsentation ist im Querformat angelegt. Drehen Sie das Gerät — oder öffnen Sie den Link am Rechner.</span>
+    </div>
+
+    <script>
+      // Tastatursteuerung greift nur mit Fokus auf dem Deck.
+      window.addEventListener('load', function () {
+        var deck = document.querySelector('hyperframes-slideshow');
+        if (deck) deck.focus();
+      });
+    </script>
+  </body>
+</html>

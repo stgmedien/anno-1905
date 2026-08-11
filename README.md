@@ -3,8 +3,11 @@
 Entwurf für den Relaunch der Website des Restaurants **Anno 1905**, Schank- und
 Speisewirtschaft am Holstenplatz in Hamburg-Altona.
 
-**Live-Prototyp:** siehe Deployment-Link in den Repo-Einstellungen (Vercel)
-**Bestandsseite:** https://anno1905.de
+| | |
+|---|---|
+| **Live-Entwurf** | https://anno-1905.vercel.app |
+| **Präsentation** | https://anno-1905-praesentation.vercel.app |
+| **Bestandsseite** | https://anno1905.de |
 
 ---
 
@@ -13,6 +16,8 @@ Speisewirtschaft am Holstenplatz in Hamburg-Altona.
 | Ordner / Datei | Inhalt |
 |---|---|
 | [`prototyp/`](prototyp/) | Der lauffähige Entwurf: vier statische Seiten, mobil-first, ohne Framework |
+| [`praesentation/`](praesentation/) | Pitch-Deck (HyperFrames-Slideshow): 12 Folien + ein Abzweig, mit Sprechernotizen |
+| [`EMAIL-AN-HERRN-MUNK.md`](EMAIL-AN-HERRN-MUNK.md) | Anschreiben-Entwurf — **nicht versendet** |
 | [`ANFORDERUNGEN.md`](ANFORDERUNGEN.md) | Anforderungsliste, auf der der Entwurf beruht |
 | [`anno1905_dossier/`](anno1905_dossier/) | Vollständige Bestandsaufnahme der alten Website (Texte, Struktur, Befunde) |
 
@@ -55,5 +60,8 @@ Impressum und Datenschutz neu.
 - **Bildmaterial** stammt von der bestehenden Website und liegt beim Restaurant.
   Der vollständige Rohbestand (110 Originalfotos, 41 MB) ist bewusst **nicht**
   in diesem öffentlichen Repository abgelegt — siehe `.gitignore`.
-- **Offene Inhalte:** Die Weihnachtsmenüs fehlen; auf der Bestandsseite
-  verweisen sie auf gelöschte Dateien (404).
+- **Offene Inhalte:** Auf der Bestandsseite steht „Weihnachts Menü 1“ zweimal
+  identisch, ein zweites Menü fehlt auf Deutsch (die englische Fassung führt es),
+  und die Mindestpersonenzahlen widersprechen sich zwischen den Sprachfassungen.
+  Vor der Übernahme mit dem Haus klären. Details in
+  [`anno1905_dossier/DOSSIER.md`](anno1905_dossier/DOSSIER.md), Teil E.

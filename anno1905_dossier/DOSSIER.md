@@ -1953,8 +1953,18 @@ Vollständige Liste (auch als `bilder_inventar.csv`):
 
 # Teil E — Befunde & Auffälligkeiten (relevant für den Relaunch)
 
-1. **Tote Dateien (404 auf dem Server):**
-   - `buffet1.png` und `buffet2.png` — auf *Feierlichkeiten/Celebrations* verlinken die Toggles „Weihnachts Menü 1 / Weihnachtsbuffet 1 / Weihnachtsbuffet 2“ auf diese nicht mehr vorhandenen Bilder. **Die Inhalte der Weihnachtsmenüs fehlen damit auf der Live-Seite komplett.**
+> **Korrekturhinweis (11.08.2026):** Eine frühere Fassung dieses Abschnitts
+> behauptete, die Weihnachtsmenüs seien auf der Live-Seite nicht lesbar. **Das war
+> falsch.** Die Menütexte stehen vollständig in aufklappbaren Feldern
+> (`fusion-toggle`) und öffnen auf Klick. `buffet1.png`/`buffet2.png` sind lediglich
+> zwei schmückende Bilder auf der **englischen** Seite. Die Punkte unten sind
+> gegen Quelltext und Live-Seite nachgeprüft.
+
+1. **Weihnachtsangebote — inhaltlich fehlerhaft (nachgeprüft):**
+   - Auf `/feierlichkeiten/` steht **„Weihnachts Menü 1(ab 35 Personen): Vier Gänge“ zweimal** untereinander, mit identischem Inhalt (Ziegenkäse / Pastinakensuppe / Hirschgulasch / Bratapfel).
+   - Ein **zweites Menü fehlt auf der deutschen Seite komplett** — die englische Fassung führt es (`Christmas menu 2`).
+   - **Widersprüchliche Mindestpersonenzahlen** zwischen den Sprachfassungen: DE durchgängig „ab 35 Personen“; EN „from 20 persons“ (Menü) bzw. „from 30 people“ / „from 35 people“ (Buffets). Eine Anfrage für 25 Personen wird also je nach Sprachfassung abgelehnt oder angenommen.
+   - `buffet1.png` und `buffet2.png` liefern 404 — betrifft nur zwei dekorative Bilder auf `/en/celebrations/`; der Text darunter steht.
    - Alle 5 Presse-PDFs unter `/downloads/` (Hamburger_Labskaus.pdf, Essen_und_Trinken_2009/2010/2012.pdf, natuerlich_hamburg_herbst_2009.pdf) — die Pressestimmen-Links auf der Startseite laufen ins Leere.
 2. **Doppelte Inhaltsblöcke:** Start-/Home-Seite enthalten „Unsere Geschichte“ und „Pressestimmen“ doppelt (getrennte Desktop-/Mobil-Blöcke im Avada-Builder) — mit Abweichung: der 3Sat-Eintrag („Deutschland von A bis Z mit Katrin Bauerfeind“, 28.11.2009) steht nur in einer der beiden Varianten. Im Dossier sind die Blöcke zusammengeführt.
 3. **WordPress-Restbestand:** Der Standardbeitrag „Hallo Welt!“ (inkl. Beispielkommentar, Autor `robert.kores`) ist öffentlich erreichbar und in der Sitemap gelistet.
@@ -1964,3 +1974,9 @@ Vollständige Liste (auch als `bilder_inventar.csv`):
 7. **Gutschein-Bestellung:** Der Text beschreibt einen Bestellprozess per Vorkasse, auf der Seite selbst ist aber kein Formular/Shop eingebunden — nur der Telefonhinweis.
 8. **Speisekarte nur als HTML-Tabellen** (keine PDF-Karte verlinkt); Saisonkarte auf Start als Foto (`Speisekarte.jpg`, `Saisonkarte.jpg`) eingebunden.
 9. **Datenschutzerklärung** stammt aus dem e-recht24-Generator (Quellvermerk am Ende des Impressums); Kontaktformular mit Captcha und Datenschutz-Checkbox vorhanden.
+10. **Widersprüchliche Postleitzahl:** Die Kopfzeile jeder Seite nennt „Holstenplatz 17 in **22765** Hamburg“, der Impressumstext „**22769** Hamburg“. Eine der beiden Angaben ist falsch — im Impressum ist das ein rechtlicher Mangel, und uneinheitliche Adressdaten schaden der Auffindbarkeit bei Google. (Google Maps führt das Haus unter 22769.)
+11. **Tippfehler in der Navigation:** Der Menüpunkt heißt auf allen deutschen Seiten „Öff**u**ngszeiten“ statt „Öffnungszeiten“ (3 Vorkommen je Seite).
+
+**Geprüft und *nicht* zu beanstanden:** Der Kurzlink `goo.gl/N3wBxb` zum
+Morgenpost-Artikel funktioniert weiterhin (302 auf mopo.de) — anders als bei
+den fünf PDF-Dateien liegt hier kein Fehler vor.

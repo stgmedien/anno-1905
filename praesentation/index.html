@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Anno 1905 — Ihr Auftritt im Netz</title>
+    <script src="vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="deck.css" />
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          {
+            "sceneId": "s01-titel",
+            "startTime": 0,
+            "endTime": 8,
+            "notes": "Ruhig anfangen. Nicht verkaufen. Erst zuhören: Wie läuft das Weihnachtsgeschäft dieses Jahr?"
+          },
+          {
+            "sceneId": "s02-befund",
+            "startTime": 8,
+            "endTime": 16,
+            "notes": "Ihn selbst nachsehen lassen: anno1905.de/feierlichkeiten/ — zweimal dieselbe Überschrift, zweimal derselbe Text. Als Fund vortragen, nicht als Vorwurf. Danach kurz schweigen.",
+            "fragments": [
+              9.9,
+              12.7,
+              15.4
+            ]
+          },
+          {
+            "sceneId": "s03-beweis",
+            "startTime": 16,
+            "endTime": 24,
+            "notes": "Nicht dramatisieren. Einfach fragen: Welche Zahl gilt denn nun? Meist weiß er es selbst nicht mehr — genau das ist der Punkt."
+          },
+          {
+            "sceneId": "s04-rechnung",
+            "startTime": 24,
+            "endTime": 32,
+            "notes": "Die Zahlen sind seine, nicht meine. Fragen: 'Was nehmen Sie pro Kopf bei einem Buffet?' und dann gemeinsam rechnen.",
+            "fragments": [
+              26.1,
+              28.3,
+              30.7
+            ]
+          },
+          {
+            "sceneId": "s05-presse",
+            "startTime": 32,
+            "endTime": 40,
+            "notes": "Der Testsieger-Artikel ist sein Stolz. Nicht überziehen — ein Satz genügt."
+          },
+          {
+            "sceneId": "s06-handy",
+            "startTime": 40,
+            "endTime": 48,
+            "notes": "Die Musical-Gäste sind sein Alleinstellungsmerkmal. Diese Folie gehört ihm, nicht mir."
+          },
+          {
+            "sceneId": "s07-entwurf",
+            "startTime": 48,
+            "endTime": 56,
+            "notes": "Jetzt das Telefon rüberreichen. Nicht reden, während er wischt.",
+            "fragments": [
+              50.5,
+              54.6
+            ]
+          },
+          {
+            "sceneId": "s08-karte",
+            "startTime": 56,
+            "endTime": 64,
+            "notes": "Punkt: Text findet Google, ein Foto nicht. Beispiel: jemand sucht 'Labskaus Hamburg Altona'."
+          },
+          {
+            "sceneId": "s09-selbst",
+            "startTime": 64,
+            "endTime": 72,
+            "notes": "Wichtigster Punkt für ihn persönlich: Er ruft künftig niemanden mehr an, um die Betriebsferien zu ändern.",
+            "fragments": [
+              66.2,
+              69
+            ]
+          },
+          {
+            "sceneId": "s10-preis",
+            "startTime": 72,
+            "endTime": 80,
+            "notes": "Ruhig und ohne Rechtfertigung vorlesen. Dann still sein und ihn zuerst reden lassen."
+          },
+          {
+            "sceneId": "s11-einwaende",
+            "startTime": 80,
+            "endTime": 88,
+            "notes": "Nur ansprechen, was er von sich aus fragt. Sonst überspringen.",
+            "fragments": [
+              82.1,
+              84.4,
+              86.7
+            ],
+            "hotspots": [
+              {
+                "id": "h-neffe",
+                "label": "Warum nicht der günstige Weg?",
+                "target": "vergleich",
+                "region": {
+                  "x": 52,
+                  "y": 68,
+                  "w": 40,
+                  "h": 22
+                }
+              }
+            ]
+          },
+          {
+            "sceneId": "s12-schritt",
+            "startTime": 88,
+            "endTime": 96,
+            "notes": "Konkret werden: Termin, Umfang, Zeitplan. Nicht mit leeren Händen rausgehen."
+          }
+        ],
+        "slideSequences": [
+          {
+            "id": "vergleich",
+            "label": "Der günstige Weg im Vergleich",
+            "slides": [
+              {
+                "sceneId": "b01-vergleich",
+                "startTime": 96,
+                "endTime": 104,
+                "notes": "Nur zeigen, wenn er nach Baukasten oder Bekanntem fragt. Nicht schlechtreden — die Rechnung sprechen lassen."
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- ============================================================
+         WURZELKOMPOSITION — umschließt alle Folien.
+         Der Player nimmt die Zeitleiste der ersten Komposition im
+         Dokument als Suchachse; sie muss deshalb die volle Länge haben.
+         ============================================================ -->
+    <div
+      id="szene-root"
+      data-composition-id="root"
+      data-start="0"
+      data-duration="104"
+      data-label="Deck"
+      data-width="1920"
+      data-height="1080"
+      style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #16211b;"
+    >
+
+    <!-- ============================================================
+         FOLIE 1 — Titel
+         ============================================================ -->
+    <div
+      id="szene-s01-titel"
+      data-composition-id="s01-titel"
+      data-start="0"
+      data-duration="8"
+      data-label="Titel"
+      data-width="1920"
+      data-height="1080"
+      class="buehne"
+    >
+      <section id="clip-0" class="clip" data-start="0" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <img class="bild-voll" src="assets/hero.webp" alt="Gastraum des Anno 1905" />
+        <div class="schleier"></div>
+        <div class="innen">
+          <p class="kicker" id="s01-kicker">Vorschlag für Ihren Auftritt im Netz</p>
+          <h1 id="s01-h1">Anno 1905</h1>
+          <p class="gross-serif mt-m" id="s01-sub" style="color: rgba(246,241,231,.9);">
+            Ein Haus, das seit über hundert Jahren für sich spricht —<br />
+            und eine Website, die das noch nicht tut.
+          </p>
+        </div>
+        <div class="folien-fuss">
+          <span id="s01-fuss-l">stgmedien · Jonathan Kreutzheide</span>
+          <span id="s01-fuss-r">für Bernd Munk</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 2 — Der Befund
+         ============================================================ -->
+    <div
+      id="szene-s02-befund"
+      data-composition-id="s02-befund"
+      data-start="8"
+      data-duration="8"
+      data-label="Befund"
+      data-width="1920"
+      data-height="1080"
+      class="buehne hell"
+    >
+      <section id="clip-8" class="clip" data-start="8" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <div class="zwei rechts-breit">
+            <div>
+              <p class="kicker" id="s02-kicker">Was mir aufgefallen ist</p>
+              <h2 class="schmal" id="s02-h2">Auf Ihrer Weihnachtsseite steht Menü 1 zweimal.</h2>
+              <p class="fliess" id="s02-t1">
+                Ziegenkäse, Pastinakensuppe, Hirschgulasch, Bratapfel — dasselbe
+                Vier-Gänge-Menü steht zweimal identisch untereinander.
+              </p>
+              <p class="fliess" id="s02-t2">
+                Ein <strong>zweites</strong> Menü gibt es auf der deutschen Seite nicht.
+                Auf der englischen Fassung schon.
+              </p>
+              <div class="befund" id="s02-befund">
+                <p class="titel">Ergebnis für den Gast</p>
+                <p class="text">
+                  Wer zwei Menüs zur Auswahl erwartet, sieht zweimal dasselbe —
+                  und ein Angebot Ihres Hauses gar nicht.
+                </p>
+              </div>
+            </div>
+            <div style="display:flex; justify-content:center;">
+              <div>
+                <div class="telefon" id="s02-telefon">
+                  <div class="kerbe"></div>
+                  <div class="schirm">
+                    <img src="assets/alt-menue-doppelt.png" alt="Die Weihnachtsseite zeigt dasselbe Vier-Gänge-Menü zweimal untereinander" />
+                  </div>
+                </div>
+                <p class="telefon-etikett jetzt">anno1905.de · heute</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="folien-fuss"><span>Befund</span><span>01</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 3 — Der Beweis
+         ============================================================ -->
+    <div
+      id="szene-s03-beweis"
+      data-composition-id="s03-beweis"
+      data-start="16"
+      data-duration="8"
+      data-label="Beweis"
+      data-width="1920"
+      data-height="1080"
+      class="buehne"
+    >
+      <section id="clip-16" class="clip" data-start="16" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <p class="kicker" id="s03-kicker">Derselbe Bereich, zweite Stelle</p>
+          <h2 class="klein" id="s03-h2">
+            Eine Anfrage für 25 Personen wird auf Deutsch abgewiesen — auf Englisch eingeladen.
+          </h2>
+          <div class="rechnung" style="max-width: 1240px;">
+            <div class="zeile" id="s03-z1">
+              <span class="was">Weihnachtsmenü — deutsche Seite</span>
+              <span class="wert">ab 35 Personen</span>
+            </div>
+            <div class="zeile" id="s03-z2">
+              <span class="was">Dasselbe Menü — englische Seite</span>
+              <span class="wert messing">from 20 persons</span>
+            </div>
+            <div class="zeile" id="s03-z3">
+              <span class="was">Weihnachtsbuffet — deutsche Seite</span>
+              <span class="wert">ab 35 Personen</span>
+            </div>
+            <div class="zeile" id="s03-z4">
+              <span class="was">Dasselbe Buffet — englische Seite</span>
+              <span class="wert messing">from 30 people</span>
+            </div>
+          </div>
+          <p class="fliess" id="s03-t1" style="max-width: 60ch;">
+            Beide Fassungen beschreiben dasselbe Haus und dieselbe Küche. Welche
+            Zahl gilt, weiß der Gast nicht — er entscheidet nach der, die er zuerst liest.
+          </p>
+        </div>
+        <div class="folien-fuss"><span>Beweis</span><span>02</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 4 — Die Rechnung
+         ============================================================ -->
+    <div
+      id="szene-s04-rechnung"
+      data-composition-id="s04-rechnung"
+      data-start="24"
+      data-duration="8"
+      data-label="Rechnung"
+      data-width="1920"
+      data-height="1080"
+      class="buehne hell"
+    >
+      <section id="clip-24" class="clip" data-start="24" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <p class="kicker" id="s04-kicker">Was dahinter hängt</p>
+          <h2 class="klein" id="s04-h2">Eine einzige Weihnachtsfeier wiegt schwerer als die ganze Website.</h2>
+          <div class="rechnung">
+            <div class="zeile" id="s04-z1">
+              <span class="was">Weihnachtsbuffet, Mindestgröße laut Ihrer Karte</span>
+              <span class="wert">35 Personen</span>
+            </div>
+            <div class="zeile" id="s04-z2">
+              <span class="was">Angenommen pro Person — Ihre Zahl, nicht meine</span>
+              <span class="wert">45 €</span>
+            </div>
+            <div class="zeile summe" id="s04-z3">
+              <span class="was">Umsatz einer einzigen Feier</span>
+              <span class="wert">1.575 €</span>
+            </div>
+          </div>
+          <p class="fliess" id="s04-t1" style="max-width:58ch;">
+            Getränke sind darin noch nicht enthalten. Die Frage ist deshalb nicht,
+            was eine neue Website kostet — sondern wie viele solcher Anfragen im
+            Dezember auf einer Fehlerseite enden.
+          </p>
+        </div>
+        <div class="folien-fuss"><span>Rechnung</span><span>03</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 5 — Presse
+         ============================================================ -->
+    <div
+      id="szene-s05-presse"
+      data-composition-id="s05-presse"
+      data-start="32"
+      data-duration="8"
+      data-label="Presse"
+      data-width="1920"
+      data-height="1080"
+      class="buehne"
+    >
+      <section id="clip-32" class="clip" data-start="32" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <p class="kicker" id="s05-kicker">Derselbe Fehler, zweite Stelle</p>
+          <h2 class="klein" id="s05-h2">Auch Ihre besten Kritiken sind nicht mehr abrufbar.</h2>
+          <div class="drei mt-l">
+            <div class="kachel" id="s05-k1">
+              <p class="nr">01</p>
+              <h3>Testsieger Deutschland</h3>
+              <p>ESSEN + TRINKEN, 2009/2010. Verlinkt auf der Startseite — die Datei fehlt.</p>
+            </div>
+            <div class="kachel" id="s05-k2">
+              <p class="nr">02</p>
+              <h3>„Ein wahrer Schatz“</h3>
+              <p>ESSEN + TRINKEN, Sommer 2012. Ebenfalls nicht mehr abrufbar.</p>
+            </div>
+            <div class="kachel" id="s05-k3">
+              <p class="nr">03</p>
+              <h3>Ihr Labskaus bei Kabel&nbsp;1</h3>
+              <p>„Mein Lokal, Dein Lokal“ — das Rezept aus Ihrem Haus. Link läuft ins Leere.</p>
+            </div>
+          </div>
+          <p class="fliess mt-l" id="s05-t1" style="max-width:62ch;">
+            Fünf Presseartikel sind auf der Seite verlinkt. <strong>Alle fünf sind
+            nicht mehr erreichbar.</strong> Das ist der gesammelte Vertrauensbeweis
+            von zwanzig Jahren Arbeit.
+          </p>
+        </div>
+        <div class="folien-fuss"><span>Presse</span><span>04</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 6 — Das Handy
+         ============================================================ -->
+    <div
+      id="szene-s06-handy"
+      data-composition-id="s06-handy"
+      data-start="40"
+      data-duration="8"
+      data-label="Handy"
+      data-width="1920"
+      data-height="1080"
+      class="buehne"
+    >
+      <section id="clip-40" class="clip" data-start="40" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <img class="bild-voll" src="assets/fassade.webp" alt="Fassade des Anno 1905 am Abend" style="object-position: center 30%;" />
+        <div class="schleier"></div>
+        <div class="innen">
+          <p class="kicker" id="s06-kicker">Wo die Entscheidung fällt</p>
+          <h2 class="schmal" id="s06-h2">Zwei Minuten, ein Daumen, kurz vor der Vorstellung.</h2>
+          <p class="fliess" id="s06-t1">
+            Ihr Haus liegt bei den Musical-Theatern. Ein Teil Ihrer Gäste entscheidet
+            unterwegs, auf dem Telefon, mit wenig Zeit. Diese Gäste suchen drei Dinge:
+            <strong>Haben Sie heute geöffnet, was gibt es zu essen, wie erreiche ich Sie.</strong>
+          </p>
+          <p class="fliess" id="s06-t2">
+            Auf der jetzigen Seite stehen die Öffnungszeiten weit unten, daneben ein
+            Hinweis auf Betriebsferien, deren Zeitraum längst vorbei ist.
+          </p>
+        </div>
+        <div class="folien-fuss"><span>Der Gast</span><span>05</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 7 — Der Entwurf
+         ============================================================ -->
+    <div
+      id="szene-s07-entwurf"
+      data-composition-id="s07-entwurf"
+      data-start="48"
+      data-duration="8"
+      data-label="Entwurf"
+      data-width="1920"
+      data-height="1080"
+      class="buehne hell"
+    >
+      <section id="clip-48" class="clip" data-start="48" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <div class="zwei links-breit">
+            <div>
+              <p class="kicker" id="s07-kicker">Der Vorschlag</p>
+              <h2 class="schmal" id="s07-h2">Fertig gebaut, nicht beschrieben.</h2>
+              <p class="fliess" id="s07-t1">
+                Rechts steht kein Entwurfsbild, sondern die laufende Seite. Ihre Texte,
+                Ihre Preise, Ihre vollständige Speise- und Getränkekarte sind bereits
+                eingearbeitet.
+              </p>
+              <p class="fliess" id="s07-t2">
+                <strong>Anrufen</strong> und <strong>Reservieren</strong> bleiben unten
+                immer erreichbar — ein Fingertipp, auch mit Gepäck in der anderen Hand.
+                Ihre bestehende resmio-Reservierung ist unverändert eingebunden.
+              </p>
+              <p class="fliess mt-m" id="s07-link" style="font-family: var(--serif); font-style: italic; font-size: 34px; color: var(--messing);">
+                anno-1905.vercel.app
+              </p>
+            </div>
+            <div class="telefon-paar">
+              <div>
+                <div class="telefon" id="s07-tel-alt">
+                  <div class="kerbe"></div>
+                  <div class="schirm"><img src="assets/alt-start.png" alt="Bestehende Startseite auf dem Telefon" /></div>
+                </div>
+                <p class="telefon-etikett jetzt">heute</p>
+              </div>
+              <div>
+                <div class="telefon" id="s07-tel-neu">
+                  <div class="kerbe"></div>
+                  <div class="schirm"><img src="assets/neu-start.png" alt="Neue Startseite auf dem Telefon" /></div>
+                </div>
+                <p class="telefon-etikett neu">der Entwurf</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="folien-fuss"><span>Entwurf</span><span>06</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 8 — Die Karte
+         ============================================================ -->
+    <div
+      id="szene-s08-karte"
+      data-composition-id="s08-karte"
+      data-start="56"
+      data-duration="8"
+      data-label="Karte"
+      data-width="1920"
+      data-height="1080"
+      class="buehne"
+    >
+      <section id="clip-56" class="clip" data-start="56" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <div class="zwei rechts-breit">
+            <div>
+              <p class="kicker" id="s08-kicker">Gefunden werden</p>
+              <h2 class="schmal" id="s08-h2">Wer „Labskaus Altona“ sucht, soll bei Ihnen landen.</h2>
+              <p class="fliess" id="s08-t1">
+                Ihre Karte steht im Entwurf als echter Text — nicht als Foto, nicht als PDF.
+                Das hat zwei Folgen: Google kann jedes Gericht lesen, und auf dem Telefon
+                ist alles ohne Zoomen lesbar.
+              </p>
+              <p class="fliess" id="s08-t2">
+                Vollständig übernommen: Suppen, Salate, Hamburgensien, Schnitzel,
+                Bratkartoffeln, Vegetarisches, Kinderkarte, Desserts, Saisonkarte und
+                die komplette Getränkekarte bis zum Digestif.
+              </p>
+            </div>
+            <div style="display:flex; justify-content:center;">
+              <div>
+                <div class="telefon" id="s08-telefon">
+                  <div class="kerbe"></div>
+                  <div class="schirm"><img src="assets/neu-karte.png" alt="Speisekarte des Entwurfs auf dem Telefon" /></div>
+                </div>
+                <p class="telefon-etikett neu">Speisekarte im Entwurf</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="folien-fuss"><span>Sichtbarkeit</span><span>07</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 9 — Selbst pflegen
+         ============================================================ -->
+    <div
+      id="szene-s09-selbst"
+      data-composition-id="s09-selbst"
+      data-start="64"
+      data-duration="8"
+      data-label="Selbst pflegen"
+      data-width="1920"
+      data-height="1080"
+      class="buehne hell"
+    >
+      <section id="clip-64" class="clip" data-start="64" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <p class="kicker" id="s09-kicker">Danach</p>
+          <h2 class="klein" id="s09-h2">Betriebsferien ändern Sie künftig selbst — ohne jemanden anzurufen.</h2>
+          <div class="drei mt-l">
+            <div class="kachel" id="s09-k1">
+              <p class="nr">01</p>
+              <h3>Der Hinweiskasten</h3>
+              <p>
+                Betriebsferien, Feiertage, ein Hinweis für Musicalgäste: Text ändern,
+                fertig. Oder ganz ausblenden, wenn nichts anliegt. Heute steht dort ein
+                Zeitraum, der abgelaufen ist.
+              </p>
+            </div>
+            <div class="kachel" id="s09-k2">
+              <p class="nr">02</p>
+              <h3>Kein Cookie-Banner</h3>
+              <p>
+                Die Schriften liegen auf dem eigenen Server, die Karte ist verlinkt statt
+                eingebettet. Deshalb steht dem Gast nichts im Weg, das er erst wegklicken
+                muss — auf der jetzigen Seite ist das anders.
+              </p>
+            </div>
+            <div class="kachel" id="s09-k3">
+              <p class="nr">03</p>
+              <h3>Ein Megabyte</h3>
+              <p>
+                Die ganze Seite wiegt rund ein Megabyte. Sie ist da, bevor der Gast
+                merkt, dass er gewartet hat — auch bei schlechtem Empfang am Holstenplatz.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="folien-fuss"><span>Pflege</span><span>08</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 10 — Der Preis
+         ============================================================ -->
+    <div
+      id="szene-s10-preis"
+      data-composition-id="s10-preis"
+      data-start="72"
+      data-duration="8"
+      data-label="Preis"
+      data-width="1920"
+      data-height="1080"
+      class="buehne"
+    >
+      <section id="clip-72" class="clip" data-start="72" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <p class="kicker" id="s10-kicker">Was es kostet</p>
+          <h2 class="klein mt-s" id="s10-h2" style="margin-bottom: 54px;">
+            Drei Weihnachtsfeiern, und die Seite hat sich bezahlt.
+          </h2>
+          <div class="zwei" style="height:auto; gap:64px; align-items:stretch;">
+            <div class="preis-karte gehoben" id="s10-p1">
+              <p class="art">Einmalig</p>
+              <p class="betrag">4.200 €</p>
+              <p class="einheit">zzgl. MwSt. · Fertigstellung in drei bis vier Wochen</p>
+              <ul>
+                <li>Gestaltung und Umsetzung aller Seiten</li>
+                <li>Übernahme und Aufbereitung Ihrer Texte und Preise</li>
+                <li>Bildauswahl und Bildbearbeitung</li>
+                <li>Speise-, Saison- und Getränkekarte vollständig gesetzt</li>
+                <li>Einbindung Ihrer resmio-Reservierung</li>
+                <li>Impressum und Datenschutz nach aktuellem Stand</li>
+                <li>Einrichtung bei Google und Übernahme der Domain</li>
+                <li>Einweisung bei Ihnen im Haus</li>
+              </ul>
+            </div>
+            <div class="preis-karte" id="s10-p2">
+              <p class="art">Laufend</p>
+              <p class="betrag">49 €</p>
+              <p class="einheit">im Monat · monatlich kündbar</p>
+              <ul>
+                <li>Betrieb, Domain und Sicherheitszertifikat</li>
+                <li>Tägliche Sicherung</li>
+                <li>Aktualisierungen und Erreichbarkeitsprüfung</li>
+                <li>Kleine Änderungen durch mich, ohne Zusatzrechnung</li>
+                <li>Ansprechpartner am Telefon — kein Ticketsystem</li>
+              </ul>
+              <p class="einheit mt-m" style="font-style: italic;">
+                Größeres ändern Sie ohnehin selbst.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="folien-fuss"><span>Preis</span><span>09</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 11 — Einwände
+         ============================================================ -->
+    <div
+      id="szene-s11-einwaende"
+      data-composition-id="s11-einwaende"
+      data-start="80"
+      data-duration="8"
+      data-label="Einwände"
+      data-width="1920"
+      data-height="1080"
+      class="buehne hell"
+    >
+      <section id="clip-80" class="clip" data-start="80" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <div class="zwei">
+            <div>
+              <p class="kicker" id="s11-kicker">Was Sie sich jetzt denken</p>
+              <h2 class="schmal" id="s11-h2">Die drei Fragen, die immer kommen.</h2>
+              <p class="fliess" id="s11-t1">
+                Ich beantworte sie lieber selbst, bevor Sie sie stellen müssen.
+              </p>
+            </div>
+            <div>
+              <div class="einwand" id="s11-e1">
+                <p class="frage">„Die Seite läuft doch.“</p>
+                <p class="antwort">
+                  Sie läuft. Nur ist das umsatzstärkste Angebot des Jahres darauf nicht
+                  lesbar, und die besten Kritiken sind es auch nicht. Beides seit
+                  mindestens einer Weihnachtssaison.
+                </p>
+              </div>
+              <div class="einwand" id="s11-e2">
+                <p class="frage">„Das geht doch auch billiger.“</p>
+                <p class="antwort">
+                  Ja. Der Baukasten kostet 15 € im Monat und sieht aus wie tausend
+                  andere. Ihr Haus ist seit 1905 keins von tausend anderen — das ist
+                  Ihr eigentliches Kapital.
+                </p>
+              </div>
+              <div class="einwand" id="s11-e3">
+                <p class="frage">„Dafür habe ich keine Zeit.“</p>
+                <p class="antwort">
+                  Sie brauchen zwei Termine: einmal Karte und Bilder durchgehen, einmal
+                  freigeben. Der Rest liegt bei mir. Ihre Texte stehen bereits im Entwurf.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="folien-fuss"><span>Einwände</span><span>10</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         FOLIE 12 — Nächster Schritt
+         ============================================================ -->
+    <div
+      id="szene-s12-schritt"
+      data-composition-id="s12-schritt"
+      data-start="88"
+      data-duration="8"
+      data-label="Nächster Schritt"
+      data-width="1920"
+      data-height="1080"
+      class="buehne"
+    >
+      <section id="clip-88" class="clip" data-start="88" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <img class="bild-voll" src="assets/salat.webp" alt="Gericht aus dem Anno 1905" style="opacity:.34;" />
+        <div class="schleier mittig"></div>
+        <div class="innen" style="align-items: flex-start;">
+          <p class="kicker" id="s12-kicker">Der nächste Schritt</p>
+          <h2 class="schmal" id="s12-h2">Bringen Sie die Weihnachtsseite in Ordnung — mit mir oder ohne mich.</h2>
+          <p class="fliess" id="s12-t1" style="max-width:54ch;">
+            Das doppelte Menü und die widersprüchlichen Personenzahlen sind in einer
+            halben Stunde behoben. Das ist kein Verkaufsargument — die Anfragen für
+            Dezember laufen ab September an.
+          </p>
+          <p class="fliess" id="s12-t2" style="max-width:54ch;">
+            Wenn Ihnen der Entwurf zusagt: Ich brauche einen Nachmittag bei Ihnen im
+            Haus, um Karte und Bilder durchzugehen. Drei Wochen später ist die Seite
+            online. Sagen Sie einfach, wann es Ihnen passt.
+          </p>
+          <p class="mt-l" id="s12-kontakt" style="font-family: var(--serif); font-size: 40px; line-height:1.5;">
+            Jonathan Kreutzheide · stgmedien<br />
+            <span class="messing">stgmedien@gmail.com</span>
+          </p>
+        </div>
+        <div class="folien-fuss"><span>Anno 1905 · Holstenplatz 17</span><span>11</span></div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         ABZWEIG — Vergleich (nur über Schaltfläche erreichbar)
+         ============================================================ -->
+    <div
+      id="szene-b01-vergleich"
+      data-composition-id="b01-vergleich"
+      data-start="96"
+      data-duration="8"
+      data-label="Vergleich"
+      data-width="1920"
+      data-height="1080"
+      class="buehne hell"
+    >
+      <section id="clip-96" class="clip" data-start="96" data-duration="8" data-track-index="1" style="position:absolute; inset:0;">
+        <div class="innen">
+          <p class="kicker" id="b01-kicker">Nachgefragt</p>
+          <h2 class="klein" id="b01-h2">Der günstige Weg kostet an anderer Stelle.</h2>
+          <div class="rechnung" style="max-width:1180px;">
+            <div class="zeile" id="b01-z1">
+              <span class="was">Baukasten, Vorlage von der Stange, selbst eingerichtet</span>
+              <span class="wert">ab 15 €/Monat</span>
+            </div>
+            <div class="zeile" id="b01-z2">
+              <span class="was">Ihre Karte abtippen und pflegen — rund 380 Positionen</span>
+              <span class="wert">Ihre Zeit</span>
+            </div>
+            <div class="zeile" id="b01-z3">
+              <span class="was">Fotos aufbereiten, Texte setzen, Rechtstexte prüfen</span>
+              <span class="wert">Ihre Zeit</span>
+            </div>
+            <div class="zeile" id="b01-z4">
+              <span class="was">Wenn etwas nicht geht: Hotline oder Forum</span>
+              <span class="wert">Ihre Zeit</span>
+            </div>
+            <div class="zeile summe" id="b01-z5">
+              <span class="was">Und am Ende sieht das Haus aus wie jedes andere</span>
+              <span class="wert">der eigentliche Preis</span>
+            </div>
+          </div>
+          <p class="fliess" id="b01-t1" style="max-width:64ch;">
+            Ich sage nicht, dass Baukästen schlecht sind. Für ein Haus mit dieser
+            Geschichte sind sie nur die falsche Antwort. Die gusseisernen Säulen in
+            Ihrem Gastraum hat auch niemand von der Stange gekauft.
+          </p>
+        </div>
+        <div class="folien-fuss"><span>Abzweig · Vergleich</span><span>—</span></div>
+      </section>
+    </div>
+
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+
+      // ============================================================
+      // Durchgehende Zeitleiste über die gesamte Komposition.
+      // Sie MUSS zuerst registriert werden: der Player greift sich die
+      // erste gefundene Zeitleiste als Suchachse. Steht hier eine
+      // Szenen-Zeitleiste vorn, blättert das Deck nur über deren
+      // wenige Sekunden statt über die ganze Länge.
+      // ============================================================
+      const GESAMT = 104;
+      const wurzel = gsap.timeline({ paused: true });
+      wurzel.to({}, { duration: GESAMT });
+      window.__timelines['root'] = wurzel;
+
+      // Alle Zeitleisten pausiert registrieren — die Wiedergabe steuert der Player.
+      // Einfügepositionen sind absolute Zeiten der Gesamtkomposition.
+      const T = (id) => {
+        const tl = gsap.timeline({ paused: true });
+        window.__timelines[id] = tl;
+        return tl;
+      };
+
+      // --- Folie 1 ---
+      const t1 = T('s01-titel');
+      t1.from('#s01-kicker', { opacity: 0, x: -26, duration: .7, ease: 'power2.out' }, 0.2);
+      t1.from('#s01-h1', { opacity: 0, y: 46, duration: 1.0, ease: 'power3.out' }, 0.45);
+      t1.from('#s01-sub', { opacity: 0, y: 26, duration: .9, ease: 'power2.out' }, 0.95);
+      t1.from(['#s01-fuss-l', '#s01-fuss-r'], { opacity: 0, duration: .7, stagger: .1 }, 1.5);
+
+      // --- Folie 2 (drei Haltepunkte) ---
+      const t2 = T('s02-befund');
+      t2.from('#s02-kicker', { opacity: 0, x: -26, duration: .6 }, 8.2);
+      t2.from('#s02-h2', { opacity: 0, y: 34, duration: .85, ease: 'power3.out' }, 8.35);
+      t2.from('#s02-telefon', { opacity: 0, y: 60, duration: 1.0, ease: 'power3.out' }, 8.5);
+      t2.from('#s02-t1', { opacity: 0, y: 20, duration: .6 }, 9.2);
+      t2.from('#s02-t2', { opacity: 0, y: 20, duration: .6 }, 12.0);
+      t2.from('#s02-befund', { opacity: 0, y: 24, duration: .7, ease: 'power2.out' }, 14.6);
+
+      // --- Folie 3 ---
+      const t3 = T('s03-beweis');
+      t3.from('#s03-kicker', { opacity: 0, x: -26, duration: .6 }, 16.2);
+      t3.from('#s03-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 16.35);
+      t3.from(['#s03-z1', '#s03-z2', '#s03-z3', '#s03-z4'], { opacity: 0, x: -28, duration: .6, stagger: .18, ease: 'power2.out' }, 16.9);
+      t3.from('#s03-t1', { opacity: 0, y: 20, duration: .7 }, 18.1);
+
+      // --- Folie 4 (drei Haltepunkte: die Rechnung baut sich auf) ---
+      const t4 = T('s04-rechnung');
+      t4.from('#s04-kicker', { opacity: 0, x: -26, duration: .6 }, 24.2);
+      t4.from('#s04-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 24.35);
+      t4.from('#s04-z1', { opacity: 0, x: -30, duration: .6, ease: 'power2.out' }, 25.4);
+      t4.from('#s04-z2', { opacity: 0, x: -30, duration: .6, ease: 'power2.out' }, 27.6);
+      t4.from('#s04-z3', { opacity: 0, y: 26, duration: .8, ease: 'power3.out' }, 29.8);
+      t4.from('#s04-t1', { opacity: 0, duration: .7 }, 30.6);
+
+      // --- Folie 5 ---
+      const t5 = T('s05-presse');
+      t5.from('#s05-kicker', { opacity: 0, x: -26, duration: .6 }, 32.2);
+      t5.from('#s05-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 32.35);
+      t5.from(['#s05-k1', '#s05-k2', '#s05-k3'], { opacity: 0, y: 34, duration: .75, stagger: .16, ease: 'power2.out' }, 32.9);
+      t5.from('#s05-t1', { opacity: 0, y: 20, duration: .7 }, 33.9);
+
+      // --- Folie 6 ---
+      const t6 = T('s06-handy');
+      t6.from('#s06-kicker', { opacity: 0, x: -26, duration: .6 }, 40.2);
+      t6.from('#s06-h2', { opacity: 0, y: 34, duration: .9, ease: 'power3.out' }, 40.35);
+      t6.from('#s06-t1', { opacity: 0, y: 22, duration: .7 }, 40.95);
+      t6.from('#s06-t2', { opacity: 0, y: 22, duration: .7 }, 41.35);
+
+      // --- Folie 7 (zwei Haltepunkte: erst alt, dann neu) ---
+      const t7 = T('s07-entwurf');
+      t7.from('#s07-kicker', { opacity: 0, x: -26, duration: .6 }, 48.2);
+      t7.from('#s07-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 48.35);
+      t7.from('#s07-t1', { opacity: 0, y: 20, duration: .6 }, 48.8);
+      t7.from('#s07-tel-alt', { opacity: 0, y: 50, duration: .85, ease: 'power3.out' }, 49.5);
+      t7.from('#s07-tel-neu', { opacity: 0, y: 50, duration: .85, ease: 'power3.out' }, 53.0);
+      t7.from('#s07-t2', { opacity: 0, y: 20, duration: .6 }, 53.4);
+      t7.from('#s07-link', { opacity: 0, duration: .6 }, 53.9);
+
+      // --- Folie 8 ---
+      const t8 = T('s08-karte');
+      t8.from('#s08-kicker', { opacity: 0, x: -26, duration: .6 }, 56.2);
+      t8.from('#s08-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 56.35);
+      t8.from('#s08-telefon', { opacity: 0, y: 55, duration: .95, ease: 'power3.out' }, 56.5);
+      t8.from('#s08-t1', { opacity: 0, y: 20, duration: .65 }, 56.9);
+      t8.from('#s08-t2', { opacity: 0, y: 20, duration: .65 }, 57.3);
+
+      // --- Folie 9 (zwei Haltepunkte) ---
+      const t9 = T('s09-selbst');
+      t9.from('#s09-kicker', { opacity: 0, x: -26, duration: .6 }, 64.2);
+      t9.from('#s09-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 64.35);
+      t9.from('#s09-k1', { opacity: 0, y: 32, duration: .7, ease: 'power2.out' }, 64.9);
+      t9.from('#s09-k2', { opacity: 0, y: 32, duration: .7, ease: 'power2.out' }, 65.4);
+      t9.from('#s09-k3', { opacity: 0, y: 32, duration: .7, ease: 'power2.out' }, 68.2);
+
+      // --- Folie 10 ---
+      const t10 = T('s10-preis');
+      t10.from('#s10-kicker', { opacity: 0, x: -26, duration: .6 }, 72.2);
+      t10.from('#s10-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 72.35);
+      t10.from('#s10-p1', { opacity: 0, y: 44, duration: .85, ease: 'power3.out' }, 72.85);
+      t10.from('#s10-p2', { opacity: 0, y: 44, duration: .85, ease: 'power3.out' }, 73.15);
+
+      // --- Folie 11 (drei Haltepunkte: ein Einwand nach dem anderen) ---
+      const t11 = T('s11-einwaende');
+      t11.from('#s11-kicker', { opacity: 0, x: -26, duration: .6 }, 80.2);
+      t11.from('#s11-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 80.35);
+      t11.from('#s11-t1', { opacity: 0, duration: .6 }, 80.8);
+      t11.from('#s11-e1', { opacity: 0, x: 34, duration: .7, ease: 'power2.out' }, 81.3);
+      t11.from('#s11-e2', { opacity: 0, x: 34, duration: .7, ease: 'power2.out' }, 83.6);
+      t11.from('#s11-e3', { opacity: 0, x: 34, duration: .7, ease: 'power2.out' }, 85.9);
+
+      // --- Folie 12 ---
+      const t12 = T('s12-schritt');
+      t12.from('#s12-kicker', { opacity: 0, x: -26, duration: .6 }, 88.2);
+      t12.from('#s12-h2', { opacity: 0, y: 34, duration: .9, ease: 'power3.out' }, 88.35);
+      t12.from('#s12-t1', { opacity: 0, y: 22, duration: .7 }, 88.9);
+      t12.from('#s12-t2', { opacity: 0, y: 22, duration: .7 }, 89.3);
+      t12.from('#s12-kontakt', { opacity: 0, y: 24, duration: .8, ease: 'power2.out' }, 89.9);
+
+      // --- Abzweig ---
+      const b1 = T('b01-vergleich');
+      b1.from('#b01-kicker', { opacity: 0, x: -26, duration: .6 }, 96.2);
+      b1.from('#b01-h2', { opacity: 0, y: 32, duration: .85, ease: 'power3.out' }, 96.35);
+      b1.from(['#b01-z1', '#b01-z2', '#b01-z3', '#b01-z4'], { opacity: 0, x: -28, duration: .6, stagger: .14, ease: 'power2.out' }, 96.9);
+      b1.from('#b01-z5', { opacity: 0, y: 24, duration: .75, ease: 'power3.out' }, 97.9);
+      b1.from('#b01-t1', { opacity: 0, duration: .7 }, 98.4);
+
+      // ============================================================
+      // Sichtbarkeit: nur die Szene unter dem Abspielkopf ist sichtbar.
+      // Zusätzlich werden alle Szenen-Zeitleisten auf dieselbe absolute
+      // Zeit gesetzt, damit jeder Sprung deterministisch dasselbe Bild
+      // ergibt — auch rückwärts.
+      // ============================================================
+      const SZENEN = [
+        { id: 'szene-s01-titel', tl: 's01-titel', start: 0, ende: 8 },
+        { id: 'szene-s02-befund', tl: 's02-befund', start: 8, ende: 16 },
+        { id: 'szene-s03-beweis', tl: 's03-beweis', start: 16, ende: 24 },
+        { id: 'szene-s04-rechnung', tl: 's04-rechnung', start: 24, ende: 32 },
+        { id: 'szene-s05-presse', tl: 's05-presse', start: 32, ende: 40 },
+        { id: 'szene-s06-handy', tl: 's06-handy', start: 40, ende: 48 },
+        { id: 'szene-s07-entwurf', tl: 's07-entwurf', start: 48, ende: 56 },
+        { id: 'szene-s08-karte', tl: 's08-karte', start: 56, ende: 64 },
+        { id: 'szene-s09-selbst', tl: 's09-selbst', start: 64, ende: 72 },
+        { id: 'szene-s10-preis', tl: 's10-preis', start: 72, ende: 80 },
+        { id: 'szene-s11-einwaende', tl: 's11-einwaende', start: 80, ende: 88 },
+        { id: 'szene-s12-schritt', tl: 's12-schritt', start: 88, ende: 96 },
+        { id: 'szene-b01-vergleich', tl: 'b01-vergleich', start: 96, ende: 104 },
+      ];
+
+      function zeitSetzen(t) {
+        for (let i = 0; i < SZENEN.length; i++) {
+          const s = SZENEN[i];
+          const el = document.getElementById(s.id);
+          if (!el) continue;
+          // Letzte Szene bleibt am Ende sichtbar, sonst halbe Sekunde Toleranz
+          const aktiv = t >= s.start && (t < s.ende || (i === SZENEN.length - 1 && t >= s.start));
+          el.style.opacity = aktiv ? '1' : '0';
+          el.style.visibility = aktiv ? 'visible' : 'hidden';
+          el.style.pointerEvents = aktiv ? 'auto' : 'none';
+          const tl = window.__timelines[s.tl];
+          if (tl) tl.time(Math.max(0, Math.min(t, tl.duration())), false);
+        }
+      }
+
+      window.__hfSetTime = zeitSetzen;
+      zeitSetzen(0);
+
+      wurzel.eventCallback('onUpdate', function () {
+        zeitSetzen(wurzel.time());
+      });
+    </script>
+  </body>
+</html>
