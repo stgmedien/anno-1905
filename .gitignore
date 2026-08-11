@@ -1,0 +1,19 @@
+# Lokale Werkzeug-Konfiguration (enthält maschinenspezifische Pfade)
+.claude/
+
+# QR-Code enthält die lokale LAN-IP — gehört nicht ins Repo
+prototyp/QR-CODE-HANDY.png
+
+# Rohbestand der alten Website: 110 Originalfotos (41 MB) und die
+# gespiegelten HTML-Seiten. Bewusst ausgeklammert, weil dieses Repo
+# öffentlich ist und es sich um Bildmaterial des Restaurants handelt.
+# Der Bestand liegt lokal in anno1905_dossier/ und ist über
+# DOSSIER.md + bilder_inventar.csv vollständig dokumentiert.
+anno1905_dossier/bilder/
+anno1905_dossier/rohdaten_html/
+
+# System
+.DS_Store
+*.log
+venv/
+__pycache__/
